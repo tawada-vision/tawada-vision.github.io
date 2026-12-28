@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/2bgbafl2p5kod.css","style"]
+:HL["/_next/static/media/9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/images/kalaat-towers-960.webp","image",{"imageSrcSet":"/images/kalaat-towers-640.webp 640w, /images/kalaat-towers-960.webp 960w, /images/kalaat-towers-1200.webp 1200w, /images/kalaat-towers-2000.webp 2000w","imageSizes":"100vw","fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"land-of-stories","h":64,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":[]},"h":65584,"c":"$Q2"}]]
+0:{"b":"MmhFoTym1IYQmo9IXRVkE","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
