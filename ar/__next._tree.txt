@@ -4,4 +4,4 @@
 :HL["/images/hero-960.webp","image",{"imageSrcSet":"/images/hero-640.webp 640w, /images/hero-960.webp 960w, /images/hero-1200.webp 1200w, /images/hero-1440.webp 1440w","imageSizes":"100vw","fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"ar","s":[]},"h":65584,"c":"$Q2"}]]
-0:{"b":"p9c5L6lueSm9-gKakkwGU","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"NKSL7gcv1QozKH4pybp6N","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
