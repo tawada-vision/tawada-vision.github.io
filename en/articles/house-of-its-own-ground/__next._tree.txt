@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2dw1aou64-s4-.css","style"]
+:HL["/_next/static/chunks/1jh3v1fxzq5gn.css","style"]
 :HL["/_next/static/media/9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/images/earthen-kasbah-640.webp","image",{"imageSrcSet":"/images/earthen-kasbah-640.webp 640w","imageSizes":"(min-width: 1024px) 1024px, 100vw","fetchPriority":"high"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"house-of-its-own-ground","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"articles","h":131136,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":196656,"c":"$Q2"}]]
-0:{"b":"HpNLk7dF2Ee9jBm4U3pA3","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"yoTzlfJ_UR1LYCpgStzpm","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
