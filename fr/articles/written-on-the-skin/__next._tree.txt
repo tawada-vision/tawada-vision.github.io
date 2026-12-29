@@ -1,9 +1,0 @@
-:HL["/_next/static/chunks/1jh3v1fxzq5gn.css","style"]
-:HL["/_next/static/media/9f5a2b9f13a4ecbb-s.p.35a5cae5tspm2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/images/tattooed-woman-661.webp","image",{"imageSrcSet":"/images/tattooed-woman-640.webp 640w, /images/tattooed-woman-661.webp 661w","imageSizes":"(min-width: 1024px) 1024px, 100vw","fetchPriority":"high"}]
-4:[["children",{"s":"__PAGE__","h":160}]]
-3:[["children",{"s":{"n":"slug","t":"d","k":"written-on-the-skin","s":[]},"h":65632,"c":"$Q4"}]]
-2:[["children",{"s":"articles","h":131136,"c":"$Q3"}]]
-1:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":[]},"h":196656,"c":"$Q2"}]]
-0:{"b":"yoTzlfJ_UR1LYCpgStzpm","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
